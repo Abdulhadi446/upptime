@@ -169,11 +169,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/sodeom.com.ico",
     "slug": "sodeom",
     "status": "down",
-    "uptime": "89.13%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "89.86%",
+    "uptime": "89.10%",
+    "uptimeDay": "94.58%",
+    "uptimeWeek": "99.23%",
+    "uptimeMonth": "99.82%",
+    "uptimeYear": "89.83%",
     "time": 719,
     "timeDay": 0,
     "timeWeek": 333,
@@ -222,7 +222,8 @@
       "2026-08-31": 351,
       "2026-10-17": 462,
       "2026-10-16": 732,
-      "2026-10-26": 354
+      "2026-10-26": 354,
+      "2026-12-02": 78
     }
   }
 ]
